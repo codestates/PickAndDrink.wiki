@@ -1,5 +1,4 @@
 # 프로젝트 소개
-=============
 
 ## Logo
 ![로고3](https://user-images.githubusercontent.com/77206786/145918561-69bda03c-5bae-42f4-aeb7-93ee24c5304f.jpg)
