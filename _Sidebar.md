@@ -6,5 +6,5 @@
     - [Requirements](https://github.com/codestates/PickAndDrink/wiki/Requirements)
     - [DB Schema](https://github.com/codestates/PickAndDrink/wiki/DB-Schema)
     - [Wireframe(Outer Link)](https://miro.com/app/board/uXjVObUP9Zk=/?invite_link_id=205864010258)
-    - [API(Outer Link)](https://app.gitbook.com/invite/wGqCdgC3nglhWwVW6m4P/Nq7k4nup9kvVTPO0hCwG)
+    - [API(Outer Link)](https://app.gitbook.com/invite/wGqCdgC3nglhWwVW6m4P/wnCgCXhWQR5e4X9wRKGD)
     - [Architecture Diagram](https://github.com/codestates/PickAndDrink/wiki/Architecture-Diagram)
